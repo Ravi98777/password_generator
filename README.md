@@ -141,7 +141,7 @@ Then visit `http://localhost:8000/password_generator.html`.
 
 ### 🏠 Main Generator Interface
 
-![Random Password Generator interface](password-generator.png)
+![Random Password Generator interface](password_generator.png)
 
 ### 🔑 Generated Password
 
